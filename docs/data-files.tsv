@@ -1,0 +1,178 @@
+path	bytes	role	n_obs	n_vars	X	obsm
+external/figure5/GSE266969/adata.h5ad	426514923	GBM expression for projection and pathway analysis	955003	416	present	spatial
+external/figure5/GSE266969/adata_cc_anno.h5ad	897364948	GBM cell cycle annotations	871842	347	present	X_umap,latent,spatial
+external/figure5/GSE266969/adata_celltype.h5ad	2398411952	GBM cell type annotations	907438	347	present	X_pca,X_umap,spatial
+external/figure5/Heart.h5ad	16361120	Normalized heart query for S21, restricted to the ordered 90-gene panel	157432	90	present	spatial
+external/figure5/LISTA/All_stage_expression_stereo-seq.h5ad	19233295058	LISTA mouse liver query for S21	165150	29075	present	spatial
+external/figure5/MOSTA/Mouse_brain_cell_bin.h5ad	801108900	MOSTA mouse brain query for S21	50140	25879	present	spatial
+external/figure5/Zhuang-ABCA-1-raw.h5ad	1193452436	ABCA cohort 1 expression, reference	4167870	1122	present	
+external/figure5/Zhuang-ABCA-2-raw.h5ad	520384543	ABCA cohort 2 expression, query	1915594	1122	present	
+external/figure5/Zhuang-ABCA-3-raw.h5ad	658305677	ABCA cohort 3 expression, reference	2081549	1122	present	
+external/figure5/Zhuang-ABCA-4-raw.h5ad	64247492	ABCA cohort 4 expression, query	215278	1122	present	
+external/figure5/adata_Zhuang-ABCA.h5ad	5693204908	ABCA cell metadata and spatial coordinates for the mouse brain atlas	5402051	1122	present	spatial
+external/figure5/adata_multisection_nuclei_r1_with_annotations.h5ad	495222142	Xenium expression and region annotations for the mouse brain atlas	142991	248	present	X_pca,X_umap,spatial
+external/figure5/mouse_cns/adata.h5ad	822940576	Mouse CNS atlas expression and annotations	1091280	1022	present	X_umap,spatial
+figure2/ablation/query.h5ad	206032754	AB split for the training ablations, S17–S19	156978	374	present	spatial
+figure2/ablation/ref.h5ad	236330720	AB split for the training ablations, S17–S19	184584	374	present	spatial
+figure2/baselines/Liulab_heart_hvgs.pkl	28462	Single-cell gene mappings or feature list				
+figure2/baselines/ensembl2name.csv	801074	Single-cell gene mappings or feature list				
+figure2/baselines/mart_export.txt	3570765	Single-cell gene mappings or feature list				
+figure2/baselines/mouse2human.pkl	1452272	Single-cell gene mappings or feature list				
+figure2/boundary/boundary_f1_per_slice.csv	4943	Boundary metrics				
+figure2/boundary/boundary_f1_pvalue.csv	100	Boundary metrics				
+figure2/boundary/boundary_f1_summary.csv	1169	Boundary metrics				
+figure2/injury/BANKSY.h5ad	12159194	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/CAST.h5ad	10897402	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/CellCharter.h5ad	12159194	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/NicheCompass.h5ad	10897402	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/SPACE.h5ad	10897402	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/STAligner.h5ad	12157458	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/TISCOPE.h5ad	10897402	Heart injury results for plots	157506	0	omitted	X_umap,spatial
+figure2/injury/metrics_all.csv	973	Heart injury results for plots				
+figure2/injury/metrics_batch_only.csv	473	Heart injury results for plots				
+figure2/injury/nicheformer_finetune.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/injury/nicheformer_zeroshot.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/injury/ops_quick.csv	199	Heart injury results for plots				
+figure2/injury/pca.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/injury/scalex.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/injury/scarches.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/injury/scgpt_finetune.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/injury/scgpt_zeroshot.h5ad	9317398	Heart injury results for plots	157506	0	omitted	X_umap
+figure2/metrics/AB.metric.csv	4051	Final benchmark table				
+figure2/metrics/AD.metric.csv	4054	Final benchmark table				
+figure2/metrics/ari_table_all_methods.csv	2586	Final benchmark table				
+figure2/metrics/heart.metric.csv	4012	Final benchmark table				
+figure2/metrics/mouse_brain_RS.metric.csv	4082	Final benchmark table				
+figure2/metrics/mouse_brain_tech2.metric.csv	4035	Final benchmark table				
+figure2/metrics/summary.metric.csv	7158	Final benchmark table				
+figure2/plots/AB.h5ad	28296744	Plotting view, spatial and single-cell benchmarks	184584	0	omitted	X_umap,X_umap_banksy,X_umap_cast,X_umap_cellcharter,X_umap_niche,X_umap_space,X_umap_staligner,spatial
+figure2/plots/AD.h5ad	4649651	Plotting view, spatial and single-cell benchmarks	35771	0	omitted	X_umap,X_umap_banksy,X_umap_cast,X_umap_cellcharter,X_umap_niche,X_umap_space,X_umap_staligner,X_umap_stamp,spatial
+figure2/plots/RS.h5ad	14162341	Plotting view, spatial and single-cell benchmarks	116565	0	omitted	X_umap,X_umap_banksy,X_umap_cast,X_umap_cellcharter,X_umap_niche,X_umap_space,X_umap_staligner,spatial
+figure2/plots/adata_AB_sc_methods.h5ad	28297248	Plotting view, spatial and single-cell benchmarks	184584	0	omitted	X_umap_nicheformer_ft,X_umap_nicheformer_zs,X_umap_pca,X_umap_scalex,X_umap_scarches,X_umap_scgpt_ft,X_umap_scgpt_zs,spatial
+figure2/plots/adata_AD_sc_methods.h5ad	4367859	Plotting view, spatial and single-cell benchmarks	35771	0	omitted	X_umap_nicheformer_ft,X_umap_nicheformer_zs,X_umap_pca,X_umap_scalex,X_umap_scarches,X_umap_scgpt_ft,X_umap_scgpt_zs,spatial
+figure2/plots/adata_human_dev_heart_sc_methods.h5ad	29555539	Plotting view, spatial and single-cell benchmarks	228635	0	omitted	X_umap_nicheformer_ft,X_umap_nicheformer_zs,X_umap_pca,X_umap_scalex,X_umap_scarches,X_umap_scgpt_ft,X_umap_scgpt_zs,spatial
+figure2/plots/adata_mouse_brain_RS_sc_methods.h5ad	14162765	Plotting view, spatial and single-cell benchmarks	116565	0	omitted	X_umap_nicheformer_ft,X_umap_nicheformer_zs,X_umap_pca,X_umap_scalex,X_umap_scarches,X_umap_scgpt_ft,X_umap_scgpt_zs,spatial
+figure2/plots/adata_mouse_brain_tech2_sc_methods.h5ad	22183367	Plotting view, spatial and single-cell benchmarks	174591	0	omitted	X_umap_nicheformer_ft,X_umap_nicheformer_zs,X_umap_pca,X_umap_scalex,X_umap_scarches,X_umap_scgpt_ft,X_umap_scgpt_zs,spatial
+figure2/plots/heart.h5ad	29554747	Plotting view, spatial and single-cell benchmarks	228635	0	omitted	X_umap,X_umap_banksy,X_umap_cast,X_umap_cellcharter,X_umap_niche,X_umap_space,X_umap_staligner,spatial
+figure2/plots/tech2.h5ad	22359854	Plotting view, spatial and single-cell benchmarks	174591	0	omitted	X_umap,X_umap_banksy,X_umap_cast,X_umap_cellcharter,X_umap_niche,X_umap_space,X_umap_staligner,spatial
+figure2/sagittal3.h5ad	299313882	Section perturbation benchmark	207591	1022	present	X_pca,spatial,spatial_raw
+figure3/adata_4230943.h5ad	16425179317	Spatiotemporal brain and historical split	4230943	300	present	X_pca,X_umap,spatial
+figure3/clinical/colitis/nichecompass.h5ad	445791973	Disease projection plot input	136439	0	omitted	X_umap,nichecompass_latent
+figure3/clinical/colitis/ops_baselines.csv	470	Disease projection plot input				
+figure3/clinical/colitis/ops_spatial.csv	489	Disease projection plot input				
+figure3/clinical/colitis/scalex.h5ad	11921820	Disease projection plot input	136439	0	omitted	X_umap,latent
+figure3/clinical/colitis/scarches.h5ad	10732289	Disease projection plot input	136439	0	omitted	X_umap,latent
+figure3/clinical/colitis/tiscope.h5ad	19008381	Disease projection plot input	136439	0	omitted	X_umap,latent
+figure3/clinical/heart_injury/nichecompass.h5ad	349691992	Disease projection plot input	157506	0	omitted	X_umap,nichecompass_latent
+figure3/clinical/heart_injury/ops_baselines.csv	122	Disease projection plot input				
+figure3/clinical/heart_injury/ops_spatial.csv	131	Disease projection plot input				
+figure3/clinical/heart_injury/scalex.h5ad	13770776	Disease projection plot input	157486	0	omitted	X_umap,latent
+figure3/clinical/heart_injury/scarches.h5ad	12400314	Disease projection plot input	157506	0	omitted	X_umap,latent
+figure3/clinical/heart_injury/tiscope.h5ad	22079512	Disease projection plot input	157506	0	omitted	X_umap,latent
+figure3/runtime/ab_ad/AB_nichecompass_mapping_times.txt	13	Archived mapping timing and summaries				
+figure3/runtime/ab_ad/AB_tiscope_mapping_times.txt	12	Archived mapping timing and summaries				
+figure3/runtime/ab_ad/AD_nichecompass_mapping_times.txt	12	Archived mapping timing and summaries				
+figure3/runtime/ab_ad/AD_tiscope_mapping_times.txt	11	Archived mapping timing and summaries				
+figure3/runtime/scalability/label_transfer_summary.csv	2756	Archived mapping timing and summaries				
+figure3/runtime/scalability/mapping_times_nichecompass.txt	87	Archived mapping timing and summaries				
+figure3/runtime/scalability/mapping_times_tiscope.txt	80	Archived mapping timing and summaries				
+figure3/runtime/scalability/scalability_summary.csv	425	Archived mapping timing and summaries				
+figure3/split_batches.json	774	Spatiotemporal brain and historical split				
+figure3/transfer/AB/nichecompass.h5ad	347124112	Transfer metrics, confusion and UMAP input	378918	0	omitted	X_umap,nichecompass_latent
+figure3/transfer/AB/scalex.h5ad	38317528	Transfer metrics, confusion and UMAP input	341562	0	omitted	X_umap,latent
+figure3/transfer/AB/scarches.h5ad	31447016	Transfer metrics, confusion and UMAP input	341562	0	omitted	X_umap,latent
+figure3/transfer/AB/tiscope.h5ad	56047912	Transfer metrics, confusion and UMAP input	341562	0	omitted	X_umap,latent
+figure3/transfer/AD/nichecompass.h5ad	260759577	Transfer metrics, confusion and UMAP input	72165	0	omitted	X_umap,nichecompass_latent
+figure3/transfer/AD/scalex.h5ad	5215336	Transfer metrics, confusion and UMAP input	72165	0	omitted	latent
+figure3/transfer/AD/scarches.h5ad	6664468	Transfer metrics, confusion and UMAP input	72165	0	omitted	X_umap,latent
+figure3/transfer/AD/tiscope.h5ad	9625377	Transfer metrics, confusion and UMAP input	72165	0	omitted	X_umap,latent
+figure4/CellChat/colitis_TM10_cellchat.rds	33016943	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM11_cellchat.rds	50055311	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM12_cellchat.rds	34101519	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM13_cellchat.rds	9182358	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM14_cellchat.rds	16630233	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM15_cellchat.rds	24904796	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM16_cellchat.rds	22608616	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM17_cellchat.rds	2863546	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM1_cellchat.rds	78938607	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM2_cellchat.rds	83882207	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM3_cellchat.rds	74153995	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM4_cellchat.rds	59368481	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM5_cellchat.rds	59374982	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM6_cellchat.rds	62588289	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM7_cellchat.rds	53065580	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM8_cellchat.rds	57487199	Saved module-specific CellChat object				
+figure4/CellChat/colitis_TM9_cellchat.rds	16668536	Saved module-specific CellChat object				
+figure4/adata_day0.h5ad	17963853784	Colitis input or cell annotation	1348582	990	present	X_pca,X_umap
+figure4/adata_day35.h5ad	1512488270	Colitis input or cell annotation	90960	990	present	X_pca,X_pca_harmony,X_umap
+figure4/annotation.h5ad	363702290	Colitis input or cell annotation	1439542	0	omitted	X_umap,spatial
+figure4/metadata.csv	373165006	Colitis input or cell annotation				
+figure4/tables/GO_pathways_for_dotplot.csv	26922	Published analysis tables				
+figure4/tables/colitis_GO_TM1 - Enteric Nervous-Stromal-Adipose.csv	76869	Published analysis tables				
+figure4/tables/colitis_GO_TM1 - Enteric Nervous-Stromal.csv	76869	Published analysis tables				
+figure4/tables/colitis_GO_TM10 - Endo-Immune-Adipose.csv	60226	Published analysis tables				
+figure4/tables/colitis_GO_TM10 - Endo-Immune-FB-Adipose.csv	60226	Published analysis tables				
+figure4/tables/colitis_GO_TM11 - Epi.csv	311648	Published analysis tables				
+figure4/tables/colitis_GO_TM12 - Enteric Nervous-ICC-SMC.csv	73722	Published analysis tables				
+figure4/tables/colitis_GO_TM12 - Enteric Nervous-ICC.csv	73722	Published analysis tables				
+figure4/tables/colitis_GO_TM13 - Immune.csv	218003	Published analysis tables				
+figure4/tables/colitis_GO_TM14 - Immune-FB.csv	267179	Published analysis tables				
+figure4/tables/colitis_GO_TM15 - Epi.csv	234395	Published analysis tables				
+figure4/tables/colitis_GO_TM16 - Immune.csv	249817	Published analysis tables				
+figure4/tables/colitis_GO_TM17 - Immune.csv	247089	Published analysis tables				
+figure4/tables/colitis_GO_TM2 - Enteric Nervous-ICC-SMC.csv	134450	Published analysis tables				
+figure4/tables/colitis_GO_TM2 - Enteric Nervous-ICC.csv	134450	Published analysis tables				
+figure4/tables/colitis_GO_TM3 - Epi.csv	111458	Published analysis tables				
+figure4/tables/colitis_GO_TM4 - Immune-FB.csv	216284	Published analysis tables				
+figure4/tables/colitis_GO_TM5 -  Endo-FB.csv	49966	Published analysis tables				
+figure4/tables/colitis_GO_TM5 - Endo-Immune.csv	49966	Published analysis tables				
+figure4/tables/colitis_GO_TM6 - Epi.csv	169826	Published analysis tables				
+figure4/tables/colitis_GO_TM7 - Endo-Immune-FB.csv	91519	Published analysis tables				
+figure4/tables/colitis_GO_TM7 - Endo-Immune.csv	91519	Published analysis tables				
+figure4/tables/colitis_GO_TM8 - Epi.csv	72296	Published analysis tables				
+figure4/tables/colitis_GO_TM9 - Endo-Stromal-Adipose.csv	121539	Published analysis tables				
+figure4/tables/colitis_GO_TM9 - Endo-Stromal.csv	121539	Published analysis tables				
+figure4/tables/colitis_GO_Undefined.csv	37769	Published analysis tables				
+figure4/tables/colitis_Roe_OR.csv	21478	Published analysis tables				
+figure4/tables/colitis_Roe_P.csv	21167	Published analysis tables				
+figure4/tables/colitis_TM_enrich_score.pkl	5129	Published analysis tables				
+figure4/tables/flow_colitis_TM_matrix.csv	11531	Published analysis tables				
+figure4/tables/flow_colitis_TM_obs.csv	614	Published analysis tables				
+figure4/tables/flow_colitis_TMs.csv	96114	Published analysis tables				
+figure6/MSigDB_Hallmark_2020.txt	44286	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/TM_tissue_enrichment_counts.tsv	461	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/TM_tissue_enrichment_matrix.tsv	2505	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/annotation/adata_HumanLiverCancerPatient2_region_0.h5ad	43247491	Slide cell-type labels	592171	0	omitted	
+figure6/annotation/adata_Xenium_V1_hLung_cancer_section_outs.h5ad	12201141	Slide cell-type labels	150365	0	omitted	
+figure6/annotation/adata_Xenium_V1_humanLung_Cancer_FFPE_outs.h5ad	13189718	Slide cell-type labels	162254	0	omitted	
+figure6/annotation/adata_annotated.h5ad	4582823	Slide cell-type labels	56407	0	omitted	
+figure6/dset_genes.json	1430595	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/genes.txt	566	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/metadata.csv	6995	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/pan_cancer_ct_signature_scores_per_TM.csv	90653	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/pan_cancer_msigdb_hallmark_scores_per_TM.csv	105755	Pan-cancer labels, masks, gene sets or summary tables				
+figure6/scores/HumanLiverCancerPatient2_region_0.h5ad	77794330	Slide coordinates, module labels and selected signature scores	598141	0	omitted	spatial
+figure6/scores/Xenium_V1_hKidney_cancer_section_outs.h5ad	7828708	Slide coordinates, module labels and selected signature scores	56510	0	omitted	spatial
+figure6/scores/Xenium_V1_hLung_cancer_section_outs.h5ad	20787258	Slide coordinates, module labels and selected signature scores	150365	0	omitted	spatial
+figure6/scores/Xenium_V1_humanLung_Cancer_FFPE_outs.h5ad	22453796	Slide coordinates, module labels and selected signature scores	162254	0	omitted	spatial
+figure6/slide_info.csv	4530	Pan-cancer labels, masks, gene sets or summary tables				
+inputs/2023-05-05-Brain-combined.h5ad	31237200922	Shared benchmark input for Figs. 2 and 3	178338	5413	present	X_pca,X_pca_harmony,X_umap
+inputs/BrainAgingSpatialAtlas_MERFISH.h5ad	333040460	Shared benchmark input for Figs. 2 and 3	378918	374	present	X_pca,X_spatial,X_umap,spatial
+inputs/BrainAgingSpatialAtlas_counts_MERFISH.h5ad	2097522116	Shared benchmark input for Figs. 2 and 3	341562	374	present	X_pca,X_spatial,X_umap,norm_expr,spatial
+inputs/adata_ADmouse.h5ad	98556097	Shared benchmark input for Figs. 2 and 3	72165	2766	present	spatial
+inputs/adata_ADmouse_counts.h5ad	233225937	Shared benchmark input for Figs. 2 and 3	72165	2766	present	spatial
+inputs/adata_Liulab_heart_raw.h5ad	675872219	Shared benchmark input for Figs. 2 and 3	157506	39438	present	X_pca,X_umap,cell_border,spatial
+inputs/adata_Liulab_heart_refined.h5ad	699323259	Shared benchmark input for Figs. 2 and 3	157506	39549	present	X_pca,X_umap,cell_border,spatial
+inputs/adata_mouse_brain_tech2.h5ad	45239268	Shared benchmark input for Figs. 2 and 3	174660	133	present	spatial
+inputs/overall_heart_counts_merfish.h5ad	610129222	Shared benchmark input for Figs. 2 and 3	228635	238	present	X_pca,X_umap,spatial
+inputs/overall_heart_merfish.h5ad	370287574	Shared benchmark input for Figs. 2 and 3	228635	238	present	X_pca,X_umap,spatial
+nichecompass/gene_annotations/human_mouse_gene_orthologs.csv	1251121	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/metabolite_enzyme_sensor_gps/human_metabolite_enzymes.tsv	1075135	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/metabolite_enzyme_sensor_gps/human_metabolite_sensors.tsv	57265	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/metabolite_enzyme_sensor_gps/mouse_metabolite_enzymes.tsv	1106089	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/metabolite_enzyme_sensor_gps/mouse_metabolite_sensors.tsv	57680	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/nichenet_ligand_target_matrix_v2_human.csv	772256646	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/nichenet_ligand_target_matrix_v2_mouse.csv	593721299	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/nichenet_lr_network_v2_human.csv	184218	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/nichenet_lr_network_v2_mouse.csv	210829	Gene programs and gene mapping for the NicheCompass benchmark				
+nichecompass/gene_programs/omnipath_lr_network.csv	6723119	Gene programs and gene mapping for the NicheCompass benchmark				
