@@ -3,7 +3,7 @@
 02_tiscope_pipeline.py - TISCOPE integration on reference + projection of query.
 
 Usage:
-    conda run -n tiscope python 02_tiscope_pipeline.py --config configs/AB.yaml [--gpu GPU_ID]
+    conda run -n tiscope python tiscope_pipeline.py --config configs/AB.yaml [--gpu GPU_ID]
 """
 
 import argparse
