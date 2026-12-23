@@ -3,7 +3,7 @@
 03_nichecompass_pipeline.py - NicheCompass 3-stage pipeline for projection.
 
 Usage:
-    conda run -n nichecompass python 03_nichecompass_pipeline.py --config configs/AB.yaml [--gpu GPU_ID]
+    conda run -n nichecompass python nichecompass_pipeline.py --config configs/AB.yaml [--gpu GPU_ID]
 """
 
 import argparse
