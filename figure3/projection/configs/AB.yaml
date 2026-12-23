@@ -1,1 +1,49 @@
+# AB (Brain Aging Spatial Atlas MERFISH) projection comparison
+# Source: BrainAgingSpatialAtlas_MERFISH.h5ad (mouse brain, 374-gene MERFISH panel).
+# Reference = young (age 4wk + 24wk); Query = aged (age 90wk).
+# Label = tissue (8 brain regions; present in both sides -> no query-only labels).
+# Ref/query re-derived from the same atlas so TISCOPE and NicheCompass share identical
+# input (the notebook reuses a pre-trained TISCOPE reference, which NicheCompass cannot).
 
+dataset:
+  name: AB
+  species: mouse
+  label_col: tissue
+  batch_col: batch
+  query_only_labels: null      # auto-computed during preprocessing (empty for AB)
+  spot_size: 25.0              # micron coords (obsm['spatial'] = re-centered X_spatial)
+
+methods:
+  tiscope:
+    k: 10
+    epoch: 1000
+    lr: 0.003
+    patience: 10
+    num_heads: 6
+    knn_corrected: true
+    latent_key: latent
+    ref_col: projection
+    ref_value: reference
+
+  nichecompass:
+    gp_data_dir: ../../../data/nichecompass/gene_programs
+    ga_data_dir: ../../../data/nichecompass/gene_annotations
+    n_neighbors: 4
+    n_epochs: 400
+    n_epochs_all_gps: 25
+    lr: 0.001
+    lambda_edge_recon: 500000.0
+    lambda_gene_expr_recon: 300.0
+    lambda_l1_masked: 0.0
+    lambda_l1_addon: 30.0
+    edge_batch_size: 4096
+    n_sampled_neighbors: 4
+    cat_covariates_embeds_nums:
+      - 3
+    active_gp_thresh_ratio: 0.01
+    latent_key: nichecompass_latent
+    ref_col: mapping_entity
+    ref_value: reference
+
+evaluation:
+  knn_k: 20  # distance-weighted transfer in run_projection_metrics.py
