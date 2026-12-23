@@ -2,7 +2,7 @@
 
 This repository will host the scripts and notebooks for reproducing the main analyses in the TISCOPE study.
 
-**December 17, 2026** — We are organizing the code and documentation and will upload them in stages over the next week, through December 24, 2026.
+**December 17, 2026** — We are organizing the code and documentation and will upload them in stages over the coming weeks, through December 31, 2026.
 
 Install TISCOPE 0.1.0 separately from [the software repository](https://github.com/zhangqf-lab/TISCOPE#installation) using the GitHub source instructions.
 
