@@ -22,10 +22,10 @@ From `projection` run both preprocessors, then use the TISCOPE, NicheCompass, SC
 ```bash
 python preprocess_AB.py
 python preprocess_AD.py
-python 02_tiscope_pipeline.py --config configs/AB.yaml --gpu 0
-python 02_tiscope_pipeline.py --config configs/AD.yaml --gpu 0
-python 03_nichecompass_pipeline.py --config configs/AB.yaml --gpu 0
-python 03_nichecompass_pipeline.py --config configs/AD.yaml --gpu 0
+python tiscope_pipeline.py --config configs/AB.yaml --gpu 0
+python tiscope_pipeline.py --config configs/AD.yaml --gpu 0
+python nichecompass_pipeline.py --config configs/AB.yaml --gpu 0
+python nichecompass_pipeline.py --config configs/AD.yaml --gpu 0
 python run_scalex.py
 python run_scalex_ad.py
 python run_scarches.py
@@ -46,8 +46,8 @@ python measure.py tiscope AB
 python measure.py nichecompass AB
 python measure.py tiscope AD
 python measure.py nichecompass AD
-python 06_plot_scalability.py --results-dir results/scalability --out-dir figures/rerun
-python 09_plot_ab_ad.py --results-dir results/ab_ad --out-dir figures/rerun
+python plot_scalability.py --results-dir results/scalability --out-dir figures/rerun
+python plot_ab_ad.py --results-dir results/ab_ad --out-dir figures/rerun
 ```
 
 Use the method-specific environments. The current timer covers the mapping call, which may include neighbor construction, UMAP and writing output. Compute hardware, preprocessing, caching and software versions affect timing. Keep independently measured wall times separate from historical timings.
