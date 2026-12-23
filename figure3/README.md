@@ -13,7 +13,7 @@ python plot_disease.py
 * AB uses 4 and 24 weeks for reference and 90 weeks for query. The archived NicheCompass object includes extra cells and is explicitly subset by identifier. AD uses control versus disease sections. Transfer uses 20 distance-weighted neighbors.
 * S15–16 use stored disease projections and OPS tables in `data/figure3/clinical`. The complete disease-specific model reruns are outside this workflow.
 
-For 3b–c, run `python 09_plot_ab_ad.py` and `python 06_plot_scalability.py` from `runtime` to plot the original timings.
+For 3b–c, run `python plot_ab_ad.py` and `python plot_scalability.py` from `runtime` to plot the original timings.
 
 ## Refit and evaluate
 
