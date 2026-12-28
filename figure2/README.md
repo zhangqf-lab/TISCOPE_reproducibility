@@ -80,18 +80,16 @@ python score_heart_injury.py
 
 ## 2. Spatial robustness
 
-From [robustness](robustness/), prepare both section pairs once per dataset. Train TISCOPE and NicheCompass in their respective environments. Evaluate each saved model and combine the two tables.
+From [robustness](robustness/), prepare both section pairs once per dataset. Train TISCOPE in its environment and evaluate the saved TISCOPE model.
 
 ```bash
 python 01_prepare.py --dataset sagittal3
 python 02_tiscope.py --dataset sagittal3 --experiment deformation
-python 03_nichecompass.py --dataset sagittal3 --experiment deformation
-python 04_evaluate.py --dataset sagittal3 --experiment deformation --source tiscope
-python 04_evaluate.py --dataset sagittal3 --experiment deformation --source nichecompass
-python 05_summary.py --dataset sagittal3 --experiment deformation
+python 03_evaluate.py --dataset sagittal3 --experiment deformation --source tiscope
+python 04_summary.py --dataset sagittal3 --experiment deformation
 ```
 
-Repeat steps 2–5 with `partial` for partial overlap. Use `heart_merfish` for the other dataset. The file `results/<dataset>/<experiment>/metrics/combined_metrics.csv` reports transfer metrics for all query cells and the subset whose labels occur in both sections.
+Repeat steps 2–4 with `partial` for partial overlap. Use `heart_merfish` for the other dataset. The file `results/<dataset>/<experiment>/metrics/combined_metrics.csv` reports transfer metrics for all query cells and the subset whose labels occur in both sections.
 
 ## 3. AB ablations
 
